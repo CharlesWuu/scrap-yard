@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#18404d">
+  <link rel="icon" href="data:,">
+  <title>开局一个废品站</title>
+  <link rel="stylesheet" href="yard.css">
+</head>
+<body>
+  <main>
+    <canvas tabindex="0" id="yard" aria-label="回收场。点击地面或拖动移动，也可使用方向键和 WASD。按空格去回收车卖货。"></canvas>
+    <header>
+      <h1><i data-art="truck"></i><span>开局一个<em>废品站</em></span></h1>
+      <div id="goal"><b id="num">01</b><div><span id="place">巷口回收点</span><strong id="count">0 / 48</strong><div id="bar"><div></div></div></div></div>
+      <div class="actions"><div class="money"><i data-art="coin"></i><b id="cash">0</b></div>
+        <button class="round" id="sound" aria-label="关闭音效"></button>
+        <button class="round" id="pause" aria-label="暂停游戏"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M6 5h7v22H6zM19 5h7v22h-7z"/></svg></button>
+      </div>
+    </header>
+    <button id="orders" aria-label="回收订单"><i data-art="order"></i><b>订单</b></button>
+    <button id="sell" aria-label="去回收车卖货"><i data-art="truck"></i><b>回收车</b></button>
+    <div class="notify" role="status"></div>
+    <div class="hint"><i data-art="bag"></i><b id="bagSize">0 / 6</b><span id="guide">点击废品或拖动，靠近自动捡</span></div>
+    <footer aria-label="装备和工厂"></footer>
+    <div id="loading">正在打开回收站…</div>
+    <dialog aria-labelledby="title"><button id="close" aria-label="关闭">×</button><h2 id="title"></h2><section></section></dialog>
+  </main>
+  <script src="salvage.js"></script>
+  <script src="tools.js"></script>
+  <script src="worker.js"></script>
+  <script src="rules.js"></script>
+  <script src="scene.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
